@@ -1,5 +1,15 @@
 # viem
 
+## 2.58.15
+
+### Patch Changes
+
+- [#5894](https://github.com/wevm/viem/pull/5894) [`05beb2e09a2706f807cfcea8ffbd37448c806d53`](https://github.com/wevm/viem/commit/05beb2e09a2706f807cfcea8ffbd37448c806d53) Thanks [@jxom](https://github.com/jxom)! - Fixed `prepareTransactionRequest` replacing `maxFeePerGas` and `maxPriorityFeePerGas` set on the request when the chain has a `fees.estimateFeesPerGas` hook.
+
+- [#5890](https://github.com/wevm/viem/pull/5890) [`f176d15fe0f2f0be21e0fef48dd7599c7c8c2d96`](https://github.com/wevm/viem/commit/f176d15fe0f2f0be21e0fef48dd7599c7c8c2d96) Thanks [@jxom](https://github.com/jxom)! - Fixed `fallback` so a request keeps the transport order it started with when `rank` reorders the transports, and throws the last real error when no remaining transport supports the method.
+
+- [#5892](https://github.com/wevm/viem/pull/5892) [`cf76e839e057b4546ad808f4d5508fdc9c9438d5`](https://github.com/wevm/viem/commit/cf76e839e057b4546ad808f4d5508fdc9c9438d5) Thanks [@jxom](https://github.com/jxom)! - Fixed `prepareUserOperation` dropping `dataSuffix` from `callData` when the Bundler Client has a `userOperation.estimateFeesPerGas` hook.
+
 ## 2.58.14
 
 ### Patch Changes
